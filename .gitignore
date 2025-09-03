@@ -1,0 +1,20 @@
+# This .gitignore file should be placed at the root of your Unity project directory
+#
+# Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
+
+# =============== #
+# Unity generated #
+# =============== #
+[Lignes Unity Library et caches à ignorer]
+
+# ===================== #
+# Visual Studio / Rider #
+# ===================== #
+[Lignes Rider / VS .gitignore]
+
+# ============ #
+# OS generated #
+# ============ #
+[Lignes Windows / macOS .gitignore]
+
+
